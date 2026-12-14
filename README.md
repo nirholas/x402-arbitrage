@@ -22,7 +22,7 @@ The x402 price tape: same capability, different price. Find spreads and pay the 
 
 Arbitrage is the price tape for paid agent APIs. Listings across every x402 facilitator are clustered by capability and intent, the spread is computed, and a clear verdict comes back: pay cheapest, avoid the rest. Agents stop overpaying, and builders see where the market is mispriced.
 
-The same image tool costs 1 cent on one provider and 15 cents on another: same capability, 14x the price. That is a market with the lights off. Once prices are visible they converge, as they did for flights, hotels and stocks. This repo is the comparison layer for x402.
+The same capability can cost 1 cent from one provider and 15 cents from another: 15 times the price for the same job. That is a market with the lights off. Making prices visible is the first step to fixing it. This repo is the comparison layer for x402.
 
 Part of the three.ws x402 market: [x402 Bazaar](https://github.com/nirholas/x402-bazaar) · [x402 Providers](https://github.com/nirholas/x402-providers) · **x402 Arbitrage**.
 
@@ -122,7 +122,7 @@ const { opportunities } = findArbitrage(snap.items, { minSpreadPct: 50 });
 const providers = listProviders(snap.items);
 ```
 
-Zero dependencies in `src/core`: runs in Node 20+, Cloudflare Workers, Deno, Bun and browsers.
+Zero dependencies in `src/core`: only web-standard APIs (`fetch`, `URL`, `AbortController`). Tested on Node 22+ and the Cloudflare Workers fetch handler; Deno, Bun and browsers should work but are not in CI.
 
 ## Self-host
 

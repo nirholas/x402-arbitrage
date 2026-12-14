@@ -194,7 +194,7 @@ function card(o) {
 	const top = document.createElement('div');
 	top.className = 'top';
 	top.innerHTML = `
-		<span class="type-pill ${o.type === 'mcp' ? 'mcp' : ''}">${o.type.toUpperCase()}</span>
+		<span class="type-pill ${o.type === 'mcp' ? 'mcp' : ''}">${escapeHtml(String(o.type || '').toUpperCase())}</span>
 		<span class="spread-pill">+${o.spreadPct.toFixed(1)}% spread</span>
 	`;
 
