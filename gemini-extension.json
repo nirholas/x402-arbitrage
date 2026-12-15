@@ -1,6 +1,6 @@
 {
   "name": "x402-arbitrage",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "x402 Arbitrage: The x402 price tape: same capability, different price. Find spreads and pay the cheapest. No API key.",
   "contextFileName": "plugins/x402-arbitrage/skills/x402-arbitrage/SKILL.md",
   "mcpServers": {
